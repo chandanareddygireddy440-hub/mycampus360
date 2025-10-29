@@ -68,10 +68,3 @@ MyCampus360 is a complete digital solution for campus management that bridges co
 Chandana Reddy
 
 [pranathi,akash,rohith,murali,ashok]
-
-
-
----
-
-Would you like me to tailor this README for a web app, mobile app, or desktop project version of MyCampus360?
-
